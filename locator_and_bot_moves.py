@@ -2,10 +2,7 @@ import common
 import heapq
 
 
-
-
 ############################################################################
-
 
 def get_cells_in_dirs(cells_to_inspect, target):
  x = target[0]

@@ -21,26 +21,27 @@ for strategy in pivot_df2.columns:
 for strategy in pivot_df3.columns:
     axs[2].plot(pivot_df3.index, pivot_df3[strategy], marker='o', label=strategy)
 
-limit = (0.10, 0.3)
-# limit = (0.01, 0.1)
+
+alpha_range = (0.10, 1.0)
+# alpha_range = (0.01, 0.1)
 
 
 axs[0].set_title("Moves vs Alpha, by Strategy")
 axs[0].set_xlabel("Alpha")
-axs[0].set_xlim(limit)
+axs[0].set_xlim(alpha_range)
 axs[0].set_ylabel("Average Moves")
 axs[0].legend(title="Strategy")
 axs[0].grid(True)
 
 axs[1].set_title("Senses vs Alpha, by Strategy")
 axs[1].set_xlabel("Alpha")
-axs[1].set_xlim(limit)
+axs[1].set_xlim(alpha_range)
 axs[1].set_ylabel("Average Senses")
 axs[1].legend(title="Strategy")
 axs[1].grid(True)
 
 axs[2].set_title("Actions(Moves + Senses) vs Alpha, by Strategy")
-axs[2].set_xlim(limit)
+axs[2].set_xlim(alpha_range)
 axs[2].set_xlabel("Alpha")
 axs[2].set_ylabel("Average Total Actions")
 axs[2].legend(title="Strategy")
